@@ -2,6 +2,12 @@
 
 A practical Python project demonstrating Gemini function calling, AI tool integration and QA validation.
 
+## Article & Video Demo
+
+- **Read the full engineering breakdown on Medium:** [Your AI Agent Passed 13 Tests. But Did It Actually Use the Right Tool?](https://medium.com)
+- **Watch the quick demo on YouTube:** [YouTube Short](https://youtube.com)
+
+
 ## Project Objective
 
 Build an AI-powered order lookup application using Python and Google Gemini, then validate its tool-calling behavior using automated tests and real-model evaluation.
