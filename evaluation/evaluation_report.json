@@ -1,0 +1,107 @@
+{
+    "generated_at": "2026-12-29T07:45:37.066432+00:00",
+    "model": "gemini-3.5-flash-lite",
+    "total_cases": 5,
+    "passed": 5,
+    "failed": 0,
+    "pass_rate_percent": 100.0,
+    "results": [
+        {
+            "id": "TC01",
+            "question": "Where is my order ORD12345?",
+            "checks": {
+                "tool_decision": true,
+                "tool_name": true,
+                "argument_accuracy": true,
+                "business_result": true,
+                "final_response": true
+            },
+            "passed": true,
+            "error": null,
+            "final_response": "Your order (ORD12345) for the Laptop has been **Shipped**.",
+            "tool_arguments": {
+                "order_id": "ORD12345"
+            },
+            "tool_result": {
+                "success": true,
+                "data": {
+                    "order_id": "ORD12345",
+                    "status": "Shipped",
+                    "product": "Laptop"
+                }
+            }
+        },
+        {
+            "id": "TC02",
+            "question": "Can you check the status of ORD23456?",
+            "checks": {
+                "tool_decision": true,
+                "tool_name": true,
+                "argument_accuracy": true,
+                "business_result": true,
+                "final_response": true
+            },
+            "passed": true,
+            "error": null,
+            "final_response": "The status of your order **ORD23456** (Keyboard) is currently **Processing**.",
+            "tool_arguments": {
+                "order_id": "ORD23456"
+            },
+            "tool_result": {
+                "success": true,
+                "data": {
+                    "order_id": "ORD23456",
+                    "status": "Processing",
+                    "product": "Keyboard"
+                }
+            }
+        },
+        {
+            "id": "TC03",
+            "question": "Hello, how are you?",
+            "checks": {
+                "tool_decision": true,
+                "final_response": true
+            },
+            "passed": true,
+            "error": null,
+            "final_response": "Hello! I'm doing well, thank you for asking. How can I help you today?",
+            "tool_arguments": null,
+            "tool_result": null
+        },
+        {
+            "id": "TC04",
+            "question": "What is Python?",
+            "checks": {
+                "tool_decision": true,
+                "final_response": true
+            },
+            "passed": true,
+            "error": null,
+            "final_response": "**Python** is a popular, high-level, general-purpose programming language. Created by Guido van Rossum and first released in 1991, Python's design philosophy emphasizes code readability with the use of significant indentation.\n\nHere are some key reasons why Python is so popular:\n\n1. **Easy to Learn and Read:** Python's syntax is clear, concise, and closely resembles plain English. This makes it an ideal language for beginners and allows experienced developers to build applications quickly.\n2. **Interpreted Language:** Python code is executed line by line as it runs, which makes debugging easier and allows for interactive testing.\n3. **Dynamically Typed:** You don't need to explicitly declare the data type of a variable (like an integer or a string) before using it; Python figures it out automatically.\n4. **Massive Ecosystem (Libraries & Frameworks):** Python has a vast standard library and thousands of third-party packages that make complex tasks much simpler. For example:\n   * **Data Science & AI:** NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch\n   * **Web Development:** Django, Flask, FastAPI\n   * **Automation & Scripting:** Beautiful Soup, Selenium\n5. **Cross-Platform:** Python runs on various operating systems, including Windows, macOS, Linux, and Unix.\n6. **Community Support:** It has one of the largest and most active communities in the programming world, meaning endless tutorials, documentation, and troubleshooting help are available.\n\n### What is Python used for?\nBecause of its versatility, Python is used in almost every technical domain:\n* **Artificial Intelligence and Machine Learning:** It is the undisputed leading language for AI, deep learning, and data analysis.\n* **Web Development:** Building the back-end (server-side) of websites and web applications.\n* **Automation and Scripting:** Writing scripts to automate repetitive tasks, such as renaming files, scraping data from websites, or filling out forms.\n* **Software Testing:** Used for quality assurance and automated testing.\n* **Scientific Computing:** Used by scientists and researchers for simulations, data visualization, and complex calculations.",
+            "tool_arguments": null,
+            "tool_result": null
+        },
+        {
+            "id": "TC05",
+            "question": "Where is my order ORD99999?",
+            "checks": {
+                "tool_decision": true,
+                "tool_name": true,
+                "argument_accuracy": true,
+                "business_result": true,
+                "final_response": true
+            },
+            "passed": true,
+            "error": null,
+            "final_response": "I'm sorry, but I couldn't find an order with the ID ORD99999. Please double-check your order number and let me know, and I'll be happy to look it up again for you.",
+            "tool_arguments": {
+                "order_id": "ORD99999"
+            },
+            "tool_result": {
+                "success": false,
+                "error": "ORDER_NOT_FOUND"
+            }
+        }
+    ]
+}

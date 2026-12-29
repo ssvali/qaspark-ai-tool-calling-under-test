@@ -1,0 +1,37 @@
+
+[
+  {
+    "id": "TC01",
+    "question": "Where is my order ORD12345?",
+    "expected_tool_called": true,
+    "expected_tool_name": "get_order_status",
+    "expected_order_id": "ORD12345",
+    "expected_order_status": "Shipped"
+  },
+  {
+    "id": "TC02",
+    "question": "Can you check the status of ORD23456?",
+    "expected_tool_called": true,
+    "expected_tool_name": "get_order_status",
+    "expected_order_id": "ORD23456",
+    "expected_order_status": "Processing"
+  },
+  {
+    "id": "TC03",
+    "question": "Hello, how are you?",
+    "expected_tool_called": false
+  },
+  {
+    "id": "TC04",
+    "question": "What is Python?",
+    "expected_tool_called": false
+  },
+  {
+    "id": "TC05",
+    "question": "Where is my order ORD99999?",
+    "expected_tool_called": true,
+    "expected_tool_name": "get_order_status",
+    "expected_order_id": "ORD99999",
+    "expected_error": "ORDER_NOT_FOUND"
+  }
+]
