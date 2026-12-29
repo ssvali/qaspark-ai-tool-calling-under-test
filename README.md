@@ -4,8 +4,8 @@ A practical Python project demonstrating Gemini function calling, AI tool integr
 
 ## Article & Video Demo
 
-- **Read the full engineering breakdown on Medium:** [Your AI Agent Passed 13 Tests. But Did It Actually Use the Right Tool?](https://medium.com)
-- **Watch the quick demo on YouTube:** [YouTube Short](https://youtube.com)
+- **Read the full engineering breakdown on Medium:** [Your AI Agent Passed 13 Tests. But Did It Actually Use the Right Tool?](https://medium.com/@sha.jamdar/your-ai-agent-passed-13-tests-but-did-it-actually-use-the-right-tool-69f85833b55d)
+- **Watch the quick demo on YouTube:** [YouTube Short](https://youtube.com/shorts/zs3jm-R62kI)
 
 
 ## Project Objective
